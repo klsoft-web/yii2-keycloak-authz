@@ -1,11 +1,11 @@
 # Yii2 Keycloak authorization
 
- The package provides Keycloak authorization for the web service APIs of [Yii 2](https://www.yiiframework.com).
+ The package provides Keycloak authorization for the web service APIs of [Yii2](https://www.yiiframework.com).
 
  See also:
 
- -  [YII2-JWT-AUTH](https://github.com/klsoft-web/yii2-jwt-auth) - The package provides a [Yii 2](https://www.yiiframework.com) authentication method based on a JWT token
- -  [KEYCLOAK-CLIENT](https://github.com/klsoft-web/keycloak-client) - A PHP library that can be used to secure web applications with Keycloak
+ -  [Yii2 JWT Authentication](https://github.com/klsoft-web/yii2-jwt-auth) - The package provides a [Yii2](https://www.yiiframework.com) authentication method based on a JWT token
+ -  [Keycloak client](https://github.com/klsoft-web/keycloak-client) - A PHP library that can be used to secure web applications with Keycloak
 
 ## Requirement
 
