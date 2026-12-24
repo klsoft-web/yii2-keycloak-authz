@@ -1,4 +1,4 @@
-# YII2-KEYCLOAK-AUTHZ
+# Yii2 Keycloak authorization
 
  The package provides Keycloak authorization for the web service APIs of [Yii 2](https://www.yiiframework.com).
 
